@@ -1,0 +1,80 @@
+.header-controls{display:flex;align-items:center;gap:9px}.theme-button{display:flex;align-items:center;gap:8px;border:1px solid var(--border-organic);border-radius:30px;background:transparent;padding:10px 14px;font-size:13px;white-space:nowrap;color:var(--ink-sumi)}.theme-button .icon{height:16px;width:16px}.theme-button:hover{background:var(--bg-clay)}[hidden]{display:none!important}select option{background:var(--bg-washi);color:var(--ink-sumi)}input::placeholder,textarea::placeholder{color:var(--ink-muted);opacity:.8}::selection{background:#93ab81;color:#101810}.lab-content>[role=tabpanel]{min-width:0}.lab-content>[role=tabpanel]:not([hidden]){animation:appear .25s ease-out}
+@media(max-width:1150px){.theme-button span{display:none}.theme-button{padding:10px}.header-controls{gap:7px}.site-header{gap:15px}.header-nav{gap:22px}}
+@media(max-width:570px){.theme-button{padding:9px}.header-controls{gap:6px}.site-header{gap:9px}.brand strong{font-size:15px}.brand small{letter-spacing:1.8px}}
+@media(min-width:571px) and (max-width:800px){.hero-visual .hero-art{width:100%;max-width:100%}}
+@media screen{
+  :root[data-theme=dark]{color-scheme:dark;--bg-washi:#101310;--bg-clay:#1b201b;--ink-sumi:#e6e9df;--ink-muted:#acb6a7;--accent-matcha:#a4c196;--accent-terracotta:#df9a74;--border-organic:rgba(208,220,195,.19);--botanical-line:#a2b292;--botanical-leaf:#879e78;--ink-strong:#c3d5b5;--surface-selected:#2b3828;--surface-raised:#20271f;background:#101310;color:#e6e9df}
+  [data-theme=dark] body{background:var(--bg-washi)}
+  [data-theme=dark] body:before{opacity:.08}
+  [data-theme=dark] .brand-symbol{border-color:#708463}
+  [data-theme=dark] .brand small,[data-theme=dark] .brand strong i{color:#b2c2a8}
+  [data-theme=dark] .hero-halo{background:#202b1d;opacity:.7}
+  [data-theme=dark] .hero-footnote,[data-theme=dark] .vertical-note,[data-theme=dark] .specimen-label small{color:#a3b095}
+  [data-theme=dark] .hero-footnote .short-rule{background:#6b7c5c}
+  [data-theme=dark] .button.primary{background:#a4c196;border-color:#a4c196;color:#12200f;font-weight:500}
+  [data-theme=dark] .button.primary:hover{background:#b9cfae;border-color:#b9cfae}
+  [data-theme=dark] .button.quiet{border-bottom-color:#778e69}
+  [data-theme=dark] .button:not(.primary):hover{background:#252f21}
+  [data-theme=dark] .sound-button.on{background:#293a25;border-color:#718869;color:#d4e4c9}
+  [data-theme=dark] .sound-button:hover{border-color:#78936a}
+  [data-theme=dark] .philosophy-strip .icon,[data-theme=dark] .philosophy-strip .strip-end{color:#9cac8e}
+  [data-theme=dark] .lab-tabs button.selected{background:#202b1e}
+  [data-theme=dark] .lab-tabs button:hover{background:#1e281c}
+  [data-theme=dark] .brew-settings{background:rgba(18,24,17,.55)}
+  [data-theme=dark] .panel-heading>.icon{color:#90a67f}
+  [data-theme=dark] .metric-value,[data-theme=dark] .timer-display{color:var(--ink-strong)}
+  [data-theme=dark] input:not([type=range]),[data-theme=dark] select,[data-theme=dark] textarea{background-color:#171d16;color:var(--ink-sumi);border-color:#3d4a36}
+  [data-theme=dark] select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23b7c4ac' stroke-width='1.5' d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}
+  [data-theme=dark] .search-field input,[data-theme=dark] .plant-search input{background-color:transparent}
+  [data-theme=dark] .brew-steps>li:not(:last-child):before{background:#3f4b37}
+  [data-theme=dark] .step-dot{border-color:#5b6d4e;color:#afc09e}
+  [data-theme=dark] .current .step-dot{background:#a4c196;color:#182013;border-color:#a4c196}
+  [data-theme=dark] .done .step-dot{background:#31472a;color:#c2d9b2}
+  [data-theme=dark] .brew-footnote{background:#232e1f;color:#bdc9b2}
+  [data-theme=dark] .ritual-panel{background:#1c2519}
+  [data-theme=dark] .ritual-status,[data-theme=dark] .timer-caption,[data-theme=dark] .save-brew{color:#b2c59f}
+  [data-theme=dark] .ritual-status:before{background:#a4c196}
+  [data-theme=dark] .vessel-orbit,[data-theme=dark] .vessel-orbit:after{border-color:rgba(166,192,145,.14)}
+  [data-theme=dark] .vessel{filter:brightness(.84) saturate(.8)}
+  [data-theme=dark] .timer-progress{background:#414e36}
+  [data-theme=dark] .icon-button{border-color:#5c6e4e;color:#c5d2b9}
+  [data-theme=dark] .icon-button:hover{background:#303e27}
+  [data-theme=dark] .ritual-footer,[data-theme=dark] .tiny-flower{color:#96a885}
+  [data-theme=dark] .note-legend,[data-theme=dark] .search-field .icon{color:#a9bd97}
+  [data-theme=dark] .legend-line{background:#4c5c40}
+  [data-theme=dark] .recipe-card{background:#1b2119;border-color:#3a4532}
+  [data-theme=dark] .recipe-card:hover,[data-theme=dark] .recipe-card.matches{background:#293623;border-color:#8ca779}
+  [data-theme=dark] .card-origin,[data-theme=dark] .card-latin,[data-theme=dark] .card-notes,[data-theme=dark] .card-bottom{color:#b0bfa1}
+  [data-theme=dark] .recipe-card-title{color:#e4eadb}
+  [data-theme=dark] .closing-note>p{color:#c0d2ae}
+  [data-theme=dark] .closing-note>span:last-child,[data-theme=dark] .site-footer>span:not(:first-child){color:#a7b29d}
+  [data-theme=dark] .toast{background:#d4e1c8;color:#15210f;border:1px solid #9eaf91}
+  [data-theme=dark] .lab-field input,[data-theme=dark] .lab-field select,[data-theme=dark] .lab-field textarea{background-color:#171d16}
+  [data-theme=dark] .lab-ingredient-chip.selected{background:#2b3828;border-color:#7e9870;color:#d6e5c9}
+  [data-theme=dark] .lab-blend-preview{background:#1c2519}
+  [data-theme=dark] .lab-jar{color:#a9bb96}
+  [data-theme=dark] .lab-profile-row>div{background:#3d4b34}
+  [data-theme=dark] .lab-profile-row i{background:#a2bb90}
+  [data-theme=dark] .lab-tasting-form{background:#1e271b}
+  [data-theme=dark] .lab-collection-filters button.active{background:#304029;color:#d3e3c4}
+  [data-theme=dark] .lab-record,[data-theme=dark] .lab-water-card{background:#1b2119}
+  [data-theme=dark] .lab-empty svg,[data-theme=dark] .lab-water-mark{color:#a1b98d}
+  [data-theme=dark] .lab-mix-bar{background:#4e6257}
+  [data-theme=dark] .lab-mix-bar>span{background:#b0c793}
+  [data-theme=dark] .lab-hardness-display strong,[data-theme=dark] .lab-hardness-display b{color:#c1d5ae}
+  [data-theme=dark] .lab-hardness-display b{border-color:#5d744f}
+  [data-theme=dark] .lab-cooling{background:#1b2518}
+  [data-theme=dark] .lab-temperature-options button.active{background:#304228;border-color:#849f72;color:#e0ecd4}
+  [data-theme=dark] .lab-cooling-result svg,[data-theme=dark] .lab-cooling-result>strong{color:#c0d2ab}
+  [data-theme=dark] .lab-validation{border-color:#b87b5355;background:#51351b55}
+  [data-theme=dark] .mood-times button.active{background:#a4c196;color:#172112}
+  [data-theme=dark] .mood-times button.active small{color:#253c19}
+  [data-theme=dark] .mood-goals button.active{background:#2b3828;border-color:#849d75}
+  [data-theme=dark] .active .mood-radio{box-shadow:inset 0 0 0 3px #2b3828}
+  [data-theme=dark] .mood-cup-art{color:#a7bc92}
+  [data-theme=dark] .plant-card{background:#1b2119}
+  [data-theme=dark] .plant-card:hover{background:#222e1e}
+  [data-theme=dark] .plant-filters button:hover{background:#293623}
+  [data-theme=dark] .plant-filters .plant-filter-active{background:#2d3d25;border-color:#7c956b;color:#d7e4cb}
+}
+@media print{html[data-theme=dark]{--bg-washi:#fff;--bg-clay:#eee;--ink-sumi:#1c241e;--ink-muted:#5c665e;--accent-matcha:#3b6e4c;--accent-terracotta:#b85635;--border-organic:#ccc;color-scheme:light;background:white;color:#1c241e}.header-controls{display:none!important}}
